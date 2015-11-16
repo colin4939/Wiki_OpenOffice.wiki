@@ -1,0 +1,2 @@
+OpenOffice
+	Apache OpenOffice is free for everyone that can’t offer a Microsoft Office. OpenOffice provide the six personal productivity application: Word, Spreadsheet, Presentation, Database, Drawing and Equation editor. OpenOffice support Windows, Solaris, Linux and Macintosh operation systems. OpenOffice have more than 100 million downloads. Many people choose OpenOffice because is free! It provided most of the features that same as Microsoft Office Suite. Instead of using Microsoft Office, People want it for free. OpenOffice use the same file format as MS Office file.
