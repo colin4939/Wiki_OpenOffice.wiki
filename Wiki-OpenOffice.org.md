@@ -7,3 +7,11 @@ The major sponsors of OpenOffice project is The Apache Software Foundation. The 
 OpenOffice license by Apache license version 2.0. Also compatible with GPL version 3. The Software Freedom Law Center provides practical advice for developers about including permissively licensed source. GPL is the most widely used free software license which guarantees end users the freedoms to run study share and modify the software. 
 
 Since the OpenOffice is open source, any people can start working on the project after create an account on the OpenOffice community wiki page. OpenOffice community are on many different social networking. Such as Google+, Identi.ca, Twitter, Hashtags, Facebook, XING. There is a mailing lists that if anyone have ideas to improve parts of the software, or documentation, or recommendation can mail to the committee. The easy way contribute to the project is to make a donation. If you want to volunteer participate in the project, go to the volunteer orientation first, because OpenOffice involves a large range of different skills, levels of involvement and degrees of technical expertise. 
+
+Work Cited:
+[Apache OpenOffice Project](http://openoffice.apache.org/index.html)
+[OpenOffice Blog](https://blogs.apache.org/OOo/)
+[Apache License](http://openoffice.apache.org/license.html)
+[GPL Compatibility](http://www.apache.org/licenses/GPL-compatibility.html)
+[General Public License](https://en.wikipedia.org/wiki/GNU_General_Public_License) 
+[PMC FAQS](http://openoffice.apache.org/pmc-faqs.html)
